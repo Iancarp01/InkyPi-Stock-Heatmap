@@ -11,16 +11,17 @@ A third-party plugin for [InkyPi](https://github.com/fatihak/InkyPi).
 ## Install
 
 ```bash
-inkypi plugin install stock_heatmap https://github.com/Iancarp01/InkyPi-Stock-Heatmap
+sudo inkypi plugin install stock_heatmap https://github.com/Iancarp01/InkyPi-Stock-Heatmap
 ```
 
-This also installs the Python packages the plugin needs and restarts InkyPi.
+Run this on the Pi. It also installs the Python packages the plugin needs and
+restarts InkyPi. `sudo` is needed because InkyPi's Python environment belongs to root.
 
 - **Update:** run the same command again. It replaces the plugin folder, which
   resets the recorded price history (`price_history.json`), so the next
   update fills in the daily change from Yahoo Finance again.
   Your playlists and settings saved in InkyPi are kept.
-- **Uninstall:** `inkypi plugin uninstall stock_heatmap`
+- **Uninstall:** `sudo inkypi plugin uninstall stock_heatmap`
 
 ## External services
 
